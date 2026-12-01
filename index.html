@@ -6,7 +6,6 @@
 <title>Da Introdução Alimentar à Mesa da Família | Drs. Daniel e Sebastião Caldas</title>
 <meta name="description" content="Livro de introdução alimentar dos 6 aos 24 meses, escrito pelos pediatras Daniel e Sebastião Caldas, pai e filho.">
 <meta name="facebook-domain-verification" content="lj5syhd3tfgp7cspj0w30swuv9domn" />
-<link rel="canonical" href="https://caldasecaldaspediatria.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://caldasecaldaspediatria.com.br/">
 <meta property="og:title" content="Da Introdução Alimentar à Mesa da Família | Drs. Daniel e Sebastião Caldas">
@@ -16,159 +15,320 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E2240">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="img/favicon-16.png" sizes="16x16" type="image/png">
 <link rel="apple-touch-icon" href="img/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-/* Marinho + dourado da edição de luxo; títulos na Libre Caslon (a mesma do logo), sem itálico */
+/* Estilo "Ladeira" (ritmo, blocos repetidos, títulos pesados com palavra-chave em cor)
+   aplicado à marca Caldas & Caldas: marinho + dourado. */
 :root{
-  --nv:#0E2240; --nv2:#16325C; --nv3:#081630; --ou:#B8924A; --ou2:#D9BC7C; --ouc:#F7F1E3; --tx:#26303D; --suave:#5C6675; --linha:#E2E6EE;
-  --ouro:linear-gradient(120deg,#A87C34 0%,#E9CF8E 28%,#B8924A 52%,#F1DCA2 74%,#A0752E 100%);
+  --nv:#0E2240; --nv2:#16325C; --nv3:#081630;
+  --ou:#B8924A; --ou2:#E3C27F; --oud:#8A6424;          /* dourado / dourado claro (sobre marinho) / dourado escuro (texto sobre claro) */
+  --ouro:linear-gradient(120deg,#A87C34 0%,#E9CF8E 30%,#C9A35A 55%,#F1DCA2 78%,#A87C34 100%);
+  --tx:#1F2937; --suave:#5B6472; --linha:#E6E1D6; --fundo:#F8F6F1; --creme:#F3EDE0; --branco:#fff;
+  --raio:18px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Lato,system-ui,sans-serif;color:var(--tx);background:#fff;line-height:1.7;font-size:17px;overflow-x:hidden}
-img{max-width:100%;display:block}
-h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.2;color:var(--nv)}
-h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:14px}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Lato,system-ui,-apple-system,sans-serif;color:var(--tx);background:var(--fundo);line-height:1.65;font-size:17px;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-section{padding:88px 0;position:relative}
-.lead{color:var(--suave);max-width:640px;margin-bottom:44px;font-size:18px}
-.rotulo{display:block;font-size:12px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:var(--ou);margin-bottom:12px}
+.estreito{max-width:680px;margin:0 auto}
+section{padding:80px 0;position:relative}
+.claro{background:var(--fundo)}
+.branco{background:var(--branco)}
+.escuro{background:radial-gradient(120% 90% at 50% 0%,var(--nv2) 0%,var(--nv) 55%,var(--nv3) 100%);color:#fff}
 
-/* botões */
-.btn{display:inline-flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--nv3);background:var(--ouro);padding:20px 38px;border-radius:2px;text-decoration:none;
-  box-shadow:0 10px 26px rgba(184,146,74,.35);transition:transform .2s, box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(184,146,74,.45)}
-.btn-mini{font-size:12px;padding:12px 20px;box-shadow:none}
+/* títulos pesados, estilo referência */
+h1,h2,h3{font-family:Lato,sans-serif;font-weight:900;line-height:1.15;letter-spacing:-.02em;color:var(--nv)}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:18px}
+h3{font-size:22px;margin-bottom:10px}
+.dest{color:var(--oud)}
+.escuro h1,.escuro h2,.escuro h3{color:#fff}
+.escuro .dest{color:var(--ou2)}
+.centro{text-align:center}
+.linhas p{margin-bottom:12px}
+.linhas p.forte{font-weight:900;color:var(--nv)}
+.suave{color:var(--suave)}
 
-/* topo */
-.topo{position:sticky;top:0;z-index:20;background:rgba(14,34,64,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(217,188,124,.35)}
-.topo .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
-.marca{display:flex;align-items:center;gap:12px;color:var(--ou2);text-decoration:none}
-.marca svg{width:42px;height:auto}
-.marca b{font-family:"Libre Caslon Text",serif;font-size:15px;letter-spacing:.08em;display:block;line-height:1.1;color:#fff}
-.marca span{font-size:10px;letter-spacing:.16em;color:var(--ou2)}
+/* selo em pílula com ícone */
+.pilula{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--oud);
+  background:#fff;border:1px solid rgba(184,146,74,.45);border-radius:999px;padding:7px 14px 7px 10px;margin-bottom:18px}
+.pilula svg{width:16px;height:16px;flex:none}
+.escuro .pilula{background:rgba(255,255,255,.06);color:var(--ou2);border-color:rgba(227,194,127,.5)}
 
-/* hero */
-.hero{background:radial-gradient(120% 120% at 50% 0%,var(--nv2) 0%,var(--nv) 55%,var(--nv3) 100%);color:#fff;padding:80px 0 90px;overflow:hidden}
+/* caixa de destaque (citação) */
+.citacao{background:var(--creme);border-left:4px solid var(--ou);border-radius:0 14px 14px 0;padding:18px 22px;margin:22px 0;font-weight:700;color:var(--nv);font-size:18px;line-height:1.5}
+
+/* ===== BLOCO DE CTA (sempre igual) ===== */
+.cta{display:flex;flex-direction:column;align-items:center;gap:14px;margin:40px auto 0;max-width:520px;width:100%}
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:62px;padding:16px 26px;border-radius:14px;
+  background:var(--ouro);background-size:160% 100%;color:var(--nv3);font-weight:900;font-size:17px;line-height:1.25;text-align:center;text-decoration:none;
+  box-shadow:0 12px 28px rgba(168,124,52,.38),inset 0 -2px 0 rgba(0,0,0,.12);transition:transform .2s,box-shadow .2s,background-position .4s}
+.btn:hover{transform:translateY(-2px);background-position:100% 0;box-shadow:0 16px 32px rgba(168,124,52,.48)}
+.btn:focus-visible{outline:3px solid var(--ou2);outline-offset:3px}
+.btn svg{width:22px;height:22px;flex:none}
+.selo-drs{display:flex;align-items:center;gap:12px}
+.selo-drs .fotos{display:flex}
+.selo-drs .fotos img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid #fff;box-shadow:0 2px 8px rgba(14,34,64,.18)}
+.selo-drs .fotos img+img{margin-left:-12px}
+.selo-drs b{display:block;font-size:15px;font-weight:900;color:var(--nv);line-height:1.2}
+.selo-drs span{display:block;font-size:13px;color:var(--suave);line-height:1.3}
+.escuro .selo-drs b{color:#fff}
+.escuro .selo-drs span{color:#B9C6DA}
+.escuro .selo-drs .fotos img{border-color:var(--nv)}
+
+/* ===== topo ===== */
+.topo{background:var(--nv3);border-bottom:1px solid rgba(227,194,127,.25)}
+.topo .wrap{display:flex;align-items:center;justify-content:center;height:62px}
+.marca{display:flex;align-items:center;gap:10px;color:var(--ou2);text-decoration:none}
+.marca svg{width:38px;height:auto}
+.marca b{font-family:"Libre Caslon Text",serif;font-weight:400;font-size:14px;letter-spacing:.08em;display:block;line-height:1.1;color:#fff}
+.marca span{font-size:9.5px;letter-spacing:.16em;color:var(--ou2)}
+
+/* ===== 1. hero ===== */
+.hero{padding:56px 0 72px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(227,194,127,.10) 1px,transparent 1.4px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000 0%,transparent 85%);-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 85%);pointer-events:none}
+.hero .wrap{display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
+.hero h1{font-size:clamp(34px,4.6vw,54px);color:#fff;margin-bottom:28px;max-width:900px}
+.hero h1 .dest{color:var(--ou2)}
+.hero .sub{font-size:19px;color:#D5DDEA;max-width:620px;margin-bottom:10px}
+.vsl{width:100%;max-width:880px;margin:0 auto;border:1px solid rgba(227,194,127,.6);border-radius:14px;padding:8px;background:rgba(255,255,255,.04);box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.vsl vturb-smartplayer{border-radius:8px;overflow:hidden}
+.hero .sub2{font-size:16px;color:#AFC0D8;font-weight:700;margin-bottom:24px}
+.vsl-slot{width:100%;max-width:880px;margin:0 auto 32px}
+.vsl-slot .vsl{margin:0 auto}
+.vsl{position:relative}
+.vsl.flutua{position:fixed;z-index:35;right:24px;bottom:96px;width:340px;max-width:none;margin:0;padding:4px;border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.45);animation:entra .25s ease-out}
+.vsl-fechar{position:absolute;top:-12px;left:-12px;z-index:2;width:30px;height:30px;border-radius:50%;border:1px solid rgba(227,194,127,.7);background:var(--nv3);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 10px rgba(0,0,0,.35)}
+.vsl-fechar svg{width:16px;height:16px}
+.vsl-fechar[hidden]{display:none}
+@keyframes entra{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:6px}
+.chips span{font-size:13.5px;font-weight:700;color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(227,194,127,.35);border-radius:999px;padding:6px 12px;white-space:nowrap}
+.hero .cta{margin:28px auto 0}
+.arte-livro{aspect-ratio:4/5;display:flex;align-items:flex-end;justify-content:center;padding:24px 16px 0;background:radial-gradient(120% 90% at 50% 0%,var(--nv2) 0%,var(--nv) 60%,var(--nv3) 100%)}
+.hero-arte{position:relative;aspect-ratio:1/1;max-width:500px;width:100%}
+.arte-livro .hero-arte .livro{left:7%}
+.hero-arte .halo{position:absolute;left:8%;right:2%;top:8%;bottom:4%;border-radius:50%;background:radial-gradient(circle,rgba(227,194,127,.28) 0%,rgba(227,194,127,0) 68%)}
+.hero-arte .drs{position:absolute;right:0;bottom:0;width:68%;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35));-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%);mask-image:linear-gradient(180deg,#000 82%,transparent 100%)}
+.hero-arte .livro{position:absolute;left:2%;bottom:4%;width:46%;border-radius:4px 8px 8px 4px;box-shadow:-2px 0 0 rgba(255,255,255,.12) inset,0 30px 50px rgba(0,0,0,.55),0 0 0 1px rgba(227,194,127,.35);transform:perspective(900px) rotateY(12deg) rotate(-3deg);z-index:2}
+.hero-arte .livro:after{content:""}
+.hero-arte .base{position:absolute;left:0;right:0;bottom:0;height:4%;}
 .hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--ouro)}
-.hero .wrap{text-align:center;display:flex;flex-direction:column;align-items:center}
-.hero .rotulo{color:var(--ou2)}
-.hero h1{font-size:clamp(34px,5vw,58px);color:#fff;margin:0 0 18px;max-width:860px}
-.hero h1 span{color:var(--ou2)}
-.hero p.sub{font-size:19px;color:#D3DBE8;max-width:640px;margin-bottom:38px}
-.vsl{width:100%;max-width:880px;margin:0 auto 40px;border:1px solid var(--ou2);padding:10px;background:rgba(255,255,255,.03);box-shadow:0 30px 60px rgba(0,0,0,.5)}
-.vsl iframe,.vsl video{width:100%;height:100%;border:0;display:block}
-.ficha{margin-top:28px;font-size:14px;color:#AFC0D8}
-.ficha b{color:#fff}
 
-/* perguntas */
-.perguntas .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
-.balao{list-style:none}
-.balao li{font-family:"Libre Caslon Text",serif;font-size:19px;color:var(--nv);padding:14px 0;border-bottom:1px solid var(--linha)}
-.balao li:first-child{border-top:1px solid var(--linha)}
-.perguntas p{color:var(--suave);margin-bottom:14px}
-.perguntas p b{color:var(--tx)}
-.foto-consultorio{margin:40px 9px 0;max-width:440px}
-.foto-consultorio .moldura{aspect-ratio:1/1;background:var(--nv);overflow:hidden;border:1px solid var(--ou2);outline:1px solid #E1D2B0;outline-offset:8px}
-.foto-consultorio img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
-.foto-consultorio figcaption{margin-top:20px;font-size:13px;line-height:1.4;color:var(--suave)}
-.foto-consultorio figcaption b{color:var(--nv);font-weight:700}
+/* ===== 2. história ===== */
+.cap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:28px 0}
+.cap+.cap{border-top:1px solid var(--linha);padding-top:64px;margin-top:36px}
+.cap.inv .cap-foto{order:2}
+.cap-foto{border-radius:var(--raio);overflow:hidden;box-shadow:0 20px 40px rgba(14,34,64,.14);background:var(--nv)}
+.cap-foto img{width:100%;height:100%;object-fit:cover}
+.cap-foto.retrato{aspect-ratio:4/5}
+.cap-foto.quadrada{aspect-ratio:1/1}
+.cap .linhas p{font-size:18px}
+.mini{display:grid;gap:10px;margin-top:22px}
+.mini div{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--linha);border-radius:14px;padding:12px 14px;font-size:15px;line-height:1.35}
+.mini i{flex:none;width:36px;height:36px;border-radius:50%;background:var(--creme);display:grid;place-items:center;color:var(--oud)}
+.mini i svg{width:18px;height:18px}
+.mini b{display:block;color:var(--nv)}
+.mini small{display:block;color:var(--suave);font-size:13.5px}
+.chat{display:flex;flex-direction:column;gap:10px;padding:22px;background:#E9E4D8;border-radius:var(--raio);
+  background-image:radial-gradient(rgba(14,34,64,.05) 1px,transparent 1.2px);background-size:16px 16px}
+.chat p{align-self:flex-start;max-width:88%;background:#fff;color:var(--tx);padding:10px 14px;border-radius:4px 16px 16px 16px;font-size:16px;line-height:1.4;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.chat p:nth-child(even){align-self:flex-end;background:#FBF3DF;border-radius:16px 4px 16px 16px}
+.chat small{display:block;text-align:center;font-size:12px;color:var(--suave);font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
 
-/* autor */
-.sobre .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
-.autores{min-width:0}
-.foto-dr{aspect-ratio:4/5;background:var(--nv);overflow:hidden;border:1px solid var(--ou2);outline:1px solid #E1D2B0;outline-offset:8px;margin:9px}
-.foto-dr img{display:block;width:100%;height:100%;object-fit:cover}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
-.medico{margin:0;min-width:0;background:#fff;border:1px solid var(--linha);padding:6px 6px 14px;box-shadow:0 10px 24px rgba(14,34,64,.08)}
-.medico img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
-.medico figcaption{padding:12px 4px 0;text-align:center;line-height:1.3}
-.medico b{display:block;font-family:"Libre Caslon Text",serif;color:var(--nv);font-size:15px}
-.medico span{display:block;margin:5px 0 3px;color:var(--ou);font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
-.medico small{display:block;font-size:12.5px;color:var(--suave)}
-.sobre h2{margin-bottom:4px}
-.espec{color:var(--ou);font-weight:700;margin-bottom:20px}
-.credenciais{display:flex;flex-wrap:wrap;gap:8px 28px;margin-bottom:22px;font-size:15px;padding:14px 0;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
-.credenciais b{color:var(--nv)}
-.sobre p{margin-bottom:14px;color:var(--suave)}
+/* ===== 3. para quem ===== */
+.grupo{margin-top:26px}
+.grupo h3{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--suave);font-weight:900;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{font-size:15.5px;font-weight:700;color:var(--nv);background:#fff;border:1.5px solid var(--ou);border-radius:999px;padding:9px 16px;line-height:1.25}
+.grupo.idade .tags span{background:var(--nv);color:#fff;border-color:var(--nv)}
+.info{display:flex;gap:14px;align-items:flex-start;background:#EEF1F6;border-radius:14px;padding:18px 20px;margin-top:34px;font-size:15.5px;color:#3A4556;line-height:1.55}
+.info svg{flex:none;width:22px;height:22px;color:var(--nv2);margin-top:2px}
+.info b{color:var(--nv)}
 
-/* aviso */
-.aviso{max-width:820px;margin:0 auto;border-left:3px solid var(--ou);padding:6px 0 6px 26px}
-.aviso h3{font-size:22px;margin-bottom:8px}
-.aviso p{color:var(--suave)}
+/* ===== 4. mapa ===== */
+.mapa{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:44px;position:relative;counter-reset:f}
+.mapa:before{content:"";position:absolute;left:4%;right:4%;top:23px;height:2px;background:linear-gradient(90deg,rgba(227,194,127,.15),var(--ou2),rgba(227,194,127,.15))}
+.mapa li{position:relative;text-align:center}
+.mapa .n{width:48px;height:48px;margin:0 auto 14px;border-radius:50%;background:var(--nv);border:2px solid var(--ou2);display:grid;place-items:center;font-weight:900;font-size:18px;color:var(--ou2);position:relative;z-index:1}
+.mapa .idade{display:block;font-weight:900;font-size:17px;color:var(--ou2);line-height:1.2;margin-bottom:6px}
+.mapa p{font-size:14px;color:#C9D3E3;line-height:1.45}
+.fecho-mapa{margin-top:40px;font-size:20px;font-weight:900;color:#fff}
 
-/* oferta */
-.oferta{background:radial-gradient(120% 120% at 50% 0%,var(--nv2) 0%,var(--nv) 60%,var(--nv3) 100%)}
-.caixa{max-width:640px;margin:0 auto;background:#fff;padding:48px 44px;position:relative}
-.caixa:after{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--ouro)}
-.caixa h2{font-size:30px}
-.caixa ul{list-style:none;margin:20px 0 28px}
-.caixa li{padding:9px 0 9px 24px;position:relative;border-bottom:1px solid var(--linha)}
-.caixa li:before{content:"";position:absolute;left:3px;top:19px;width:7px;height:7px;background:var(--ou);transform:rotate(45deg)}
-.preco{text-align:center}
-.preco .de{color:var(--suave);text-decoration:line-through;font-size:16px}
-.preco .por{font-family:"Libre Caslon Text",serif;font-weight:700;font-size:64px;color:var(--nv);line-height:1.1}
-.preco .por{white-space:nowrap}
-.preco .por small{font-size:.5em;font-weight:700}
-.preco .parc{font-size:15px;color:var(--suave);margin:4px 0 24px}
-.caixa .btn{width:100%}
-.pagto{font-size:13px;color:var(--suave);margin-top:16px;text-align:center}
+/* ===== 5. sem x com ===== */
+.comp{display:grid;gap:12px;margin-top:36px}
+.comp-cab{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:13px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.comp-cab span:first-child{color:var(--suave);padding-left:20px}
+.comp-cab span:last-child{color:var(--oud);padding-left:20px}
+.par{display:grid;grid-template-columns:1fr 1fr;border-radius:14px;overflow:hidden;border:1px solid var(--linha);background:#fff}
+.par>div{display:flex;gap:12px;align-items:flex-start;padding:16px 20px;font-size:16px;line-height:1.45}
+.par .sem{color:#6B7280;background:#F4F4F2}
+.par .sem i{flex:none;width:12px;height:2px;background:#A0A6B0;margin-top:11px;border-radius:2px}
+.par .com{color:var(--nv);font-weight:700;background:#fff}
+.par .com svg{flex:none;width:22px;height:22px;color:var(--ou)}
+.par small{display:none}
 
-/* faq */
-.faq .wrap{max-width:780px}
-details{border-bottom:1px solid var(--linha)}
-details:first-of-type{border-top:1px solid var(--linha)}
-summary{cursor:pointer;list-style:none;font-family:"Libre Caslon Text",serif;font-size:19px;color:var(--nv);padding:20px 40px 20px 0;position:relative}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";position:absolute;right:4px;top:13px;font-family:Lato;font-size:28px;color:var(--ou);transition:transform .25s}
-details[open] summary:after{transform:rotate(45deg)}
-details p{padding:0 0 22px;color:var(--suave)}
+/* ===== 6. dentro ===== */
+.modulos{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:36px}
+.modulos details{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:0 20px}
+.modulos details:last-child:nth-child(odd){grid-column:1/-1}
+.modulos summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:center;padding:18px 0;font-weight:900;color:var(--nv);font-size:17px;line-height:1.3}
+.modulos summary::-webkit-details-marker{display:none}
+.modulos summary .num{flex:none;width:34px;height:34px;border-radius:10px;background:var(--nv);color:var(--ou2);display:grid;place-items:center;font-size:15px}
+.modulos summary .mais{margin-left:auto;flex:none;width:22px;height:22px;color:var(--ou);transition:transform .25s}
+.modulos details[open] .mais{transform:rotate(45deg)}
+.modulos details p{padding:0 0 18px 48px;color:var(--suave);font-size:15.5px}
+.caixas{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.caixas span{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:700;border-radius:10px;padding:8px 12px;line-height:1.2}
+.caixas svg{width:16px;height:16px;flex:none}
+.cx-fazer{background:#EAF4EC;color:#25603A}
+.cx-evitar{background:#FBEDEC;color:#9B3B33}
+.cx-ped{background:var(--nv);color:#fff}
+.cx-lembrar{background:#FBF3DF;color:#7A5A1E;border:1px solid #E9D39E}
+.cx-emerg{background:#fff;color:#9B3B33;border:1px solid #E7B9B4}
+
+/* ===== 7. oferta ===== */
+.oferta-card{max-width:560px;margin:0 auto;background:#fff;border-radius:22px;padding:0 0 32px;box-shadow:0 30px 60px rgba(0,0,0,.35);overflow:hidden;color:var(--tx)}
+.oferta-topo{background:linear-gradient(180deg,#F3EDE0,#fff);padding:34px 20px 8px;display:flex;justify-content:center}
+.oferta-topo img{width:52%;max-width:230px;border-radius:3px 6px 6px 3px;box-shadow:0 22px 40px rgba(14,34,64,.35),0 0 0 1px rgba(184,146,74,.4);transform:perspective(900px) rotateY(-10deg)}
+.oferta-corpo{padding:18px 32px 0}
+.oferta-card h2{color:var(--nv)}
+.oferta-corpo h2{font-size:26px;text-align:center;margin-bottom:16px}
+.lista{list-style:none;display:grid;gap:4px;margin-bottom:24px}
+.lista li{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #EFEBE2;font-size:16px;line-height:1.45}
+.lista li:last-child{border-bottom:0}
+.lista svg{flex:none;width:22px;height:22px;color:var(--ou);margin-top:1px}
+.preco{text-align:center;background:var(--fundo);border:1px solid var(--linha);border-radius:16px;padding:20px 12px}
+.preco .de{color:var(--suave);font-size:16px}
+.preco .de s{text-decoration-thickness:1.5px}
+.preco .por{font-weight:900;color:var(--nv);line-height:1.05;margin:6px 0 4px;white-space:nowrap;font-size:56px;letter-spacing:-.03em}
+.preco .por small{font-size:.42em;font-weight:900;letter-spacing:0}
+.preco .vista{font-size:18px;color:var(--nv);font-weight:700}
+.pagto{display:flex;justify-content:center;gap:10px;margin:16px 0 0;flex-wrap:wrap}
+.pagto span{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:700;color:var(--nv);border:1px solid var(--linha);border-radius:999px;padding:6px 12px;background:#fff}
+.pagto svg{width:18px;height:18px}
+.oferta-card .cta{margin-top:24px}
+.oferta-card .selo-drs b{color:var(--nv)}
+.oferta-card .selo-drs span{color:var(--suave)}
+.oferta-card .selo-drs .fotos img{border-color:#fff}
+.entrega{text-align:center;font-size:14px;color:var(--suave);margin-top:4px}
+
+/* ===== 8. autores ===== */
+.autores{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:760px;margin:36px auto 0}
+.autor{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden;box-shadow:0 14px 30px rgba(14,34,64,.08)}
+.autor img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.autor div{padding:18px 20px 20px;text-align:center}
+.autor b{display:block;font-size:20px;font-weight:900;color:var(--nv);line-height:1.2}
+.autor span{display:block;color:var(--oud);font-weight:900;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin:6px 0 4px}
+.autor small{display:block;font-size:14px;color:var(--suave)}
+.bio{max-width:680px;margin:30px auto 0;text-align:center;font-size:17.5px;color:#3A4556}
+
+/* ===== 9. FAQ ===== */
+.faq details{background:#fff;border:1px solid var(--linha);border-radius:14px;margin-bottom:10px;padding:0 20px}
+.faq summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:center;justify-content:space-between;padding:18px 0;font-weight:900;color:var(--nv);font-size:17px;line-height:1.35}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{flex:none;width:22px;height:22px;color:var(--ou);transition:transform .25s}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq details p{padding:0 0 18px;color:var(--suave);font-size:16px}
+.faq details p a{color:var(--nv);font-weight:700}
+
+/* ===== 10. fechamento ===== */
+.final p{font-size:clamp(26px,4vw,40px);font-weight:900;line-height:1.2;letter-spacing:-.02em}
+.final p+p{margin-top:6px}
+.final p.ult{color:var(--ou2)}
 
 /* rodapé */
-footer{background:var(--nv3);color:#8E9DB5;padding:16px 0;font-size:12px;border-top:2px solid var(--ou)}
-footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}
-footer .marca svg{width:28px}
-footer .marca b{font-size:12px}
-footer .marca span{display:none}
-footer p{margin:0;line-height:1.5}
+footer{background:var(--nv3);color:#93A3BC;padding:40px 0 36px;font-size:13px;border-top:3px solid var(--ou);text-align:center}
+footer .marca{justify-content:center;margin-bottom:18px}
+footer p{line-height:1.7;margin-bottom:8px}
+footer a{color:#D5DDEA}
+footer .nw{white-space:nowrap}
 
+/* WhatsApp flutuante */
+.wpp{position:fixed;right:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.28);transition:bottom .25s,transform .2s}
+.wpp:hover{transform:scale(1.06)}
+.wpp svg{width:30px;height:30px;color:#fff}
+
+/* barra fixa (celular) */
 .fixo{display:none}
-.nw{white-space:nowrap}
 
+/* ===== tablet / celular ===== */
 @media (max-width:900px){
-  section{padding:64px 0}
-  .hero{padding:52px 0 70px}
-  .perguntas .wrap,.sobre .wrap{grid-template-columns:1fr;gap:36px}
-  .foto-consultorio{margin:28px 9px 0;max-width:420px}
-  .foto-consultorio .moldura{aspect-ratio:4/3}
-  .autores{max-width:440px;width:100%;margin:0 auto}
-  .topo .btn-mini{display:none}
-  .fixo{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;transition:opacity .25s,transform .25s}
-  .fixo.oculto{opacity:0;transform:translateY(20px);pointer-events:none;visibility:hidden}
-  .fixo .btn{width:100%;padding:16px}
-  footer{padding-bottom:100px}
-  footer .wrap{justify-content:center;text-align:center}
+  section{padding:60px 0}
+  .hero{padding:32px 0 48px}
+  .hero .pilula{font-size:11px;letter-spacing:.08em;text-align:center;line-height:1.35;margin-bottom:14px}
+  .hero h1{font-size:clamp(28px,7.8vw,40px);margin-bottom:18px}
+  .vsl-slot{margin:0 -8px 22px;width:calc(100% + 16px)}
+  .vsl{padding:4px;border-radius:10px}
+  .vsl.flutua{width:44vw;right:12px;bottom:86px;padding:3px;border-radius:10px}
+  .vsl-fechar{top:-11px;left:-11px;width:28px;height:28px}
+  .hero .sub{font-size:17px}
+  .hero .sub2{font-size:15px;margin-bottom:16px}
+  .hero .cta{margin-top:22px}
+  .arte-livro{aspect-ratio:auto;padding:24px 12px 0}
+  .hero-arte{max-width:360px;aspect-ratio:5/4}
+  .hero-arte .drs{width:62%}
+  .hero-arte .livro{width:42%}
+  .cap{grid-template-columns:1fr;gap:26px}
+  .cap.inv .cap-foto{order:0}
+  .cap-foto.quadrada{aspect-ratio:4/3.6}
+  .mapa{grid-template-columns:1fr;gap:0;max-width:520px;margin-left:auto;margin-right:auto}
+  .mapa:before{left:23px;right:auto;top:10px;bottom:10px;width:2px;height:auto;background:linear-gradient(180deg,rgba(227,194,127,.2),var(--ou2),rgba(227,194,127,.2))}
+  .mapa li{display:grid;grid-template-columns:48px 1fr;gap:16px;text-align:left;padding-bottom:22px}
+  .mapa .n{margin:0}
+  .mapa .idade{font-size:18px;margin-top:2px}
+  .mapa p{font-size:15.5px}
+  .modulos{grid-template-columns:1fr;gap:10px}
+  .autores{grid-template-columns:1fr 1fr;gap:12px}
+  .fixo{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(8,22,48,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid rgba(227,194,127,.3);transition:transform .3s,opacity .3s}
+  .fixo .btn{min-height:52px;padding:12px 18px;font-size:16px;margin-right:66px;width:auto}
+  .fixo.oculto{transform:translateY(110%);opacity:0;pointer-events:none}
+  .fixo:not(.oculto)~.wpp{bottom:12px}
+  footer{padding-bottom:110px}
 }
-@media (max-width:560px){
-  body{font-size:16px}
+@media (max-width:600px){
+  body{font-size:16.5px}
   .wrap{padding:0 16px}
-  .caixa{padding:36px 20px}
-  .preco .por{font-size:52px}
-  .vsl{padding:5px;margin-bottom:30px}
-  .btn{padding:18px 22px;font-size:14px;letter-spacing:.1em}
-  .balao li{font-size:17px}
-  .duo{gap:10px;margin-top:28px}
-  .medico{padding:5px 5px 12px}
-  .medico b{font-size:14.5px}
-  .medico small{font-size:11.5px}
+  h2{font-size:clamp(27px,7.4vw,34px)}
+  .cap .linhas p{font-size:17px}
+  .citacao{font-size:17px;padding:16px 18px}
+  .chat{padding:16px}
+  .chat p{font-size:15.5px}
+  .tags{gap:8px}
+  .tags span{font-size:14.5px;padding:8px 13px}
+  .comp-cab{display:none}
+  .par{grid-template-columns:1fr}
+  .par>div{padding:14px 16px;font-size:15.5px}
+  .par small{display:block;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-bottom:2px}
+  .par .sem small{color:#8A9099}
+  .par .com small{color:var(--oud)}
+  .modulos details,.faq details{padding:0 16px}
+  .modulos details p{padding-left:0}
+  .oferta-corpo{padding:16px 18px 0}
+  .oferta-card .cta{padding:0 18px}
+  .preco .por{font-size:50px}
+  .autor div{padding:14px 6px 16px}
+  .autor b{font-size:16.5px}
+  .autor span{font-size:11px;letter-spacing:.1em}
+  .autor small{font-size:12px;white-space:nowrap}
+  .btn{font-size:16.5px;padding:15px 20px}
+  .selo-drs b{font-size:14.5px}
+  .selo-drs span{font-size:12.5px}
 }
-@media (max-width:380px){.preco .por{font-size:42px}}
+@media (max-width:360px){
+  .preco .por{font-size:42px}
+  .chips span{font-size:12.5px}
+}
+@media (min-width:901px){.modulos .mais{display:none}.modulos summary{cursor:default}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -189,9 +349,28 @@ fbq('track', 'ViewContent', {content_name: 'Da Introdução Alimentar à Mesa da
 <body>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2359730008210769&ev=PageView&noscript=1" alt=""></noscript>
 
+<!-- ícones reutilizados -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor" opacity=".16"/><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M7 12.5l3.2 3.2L17 9"/></symbol>
+  <symbol id="i-mais" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-steto" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3v6a5 5 0 0 0 10 0V3M11 14v2a5 5 0 0 0 10 0v-2"/><circle cx="21" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-balao" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-livro" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zM20 4h-6a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h7z"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 11v6M12 7.5v.01"/></symbol>
+  <symbol id="i-familia" viewBox="0 0 24 24"><circle cx="8" cy="7" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="9" r="2.3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M2.5 20a5.5 5.5 0 0 1 11 0M14 20a3.5 3.5 0 0 1 7 0"/></symbol>
+  <symbol id="i-mapa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+  <symbol id="i-pergunta" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17v.01"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M7 7l10 10M17 7L7 17"/></symbol>
+  <symbol id="i-alerta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l10 18H2z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 10v5M12 18v.01"/></symbol>
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></symbol>
+  <symbol id="i-cartao" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2.6" d="M2.5 10h19"/></symbol>
+  <symbol id="i-pix" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 2.8l9.2 9.2-9.2 9.2L2.8 12z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M7.5 12l4.5-4.5 4.5 4.5-4.5 4.5z"/></symbol>
+</svg>
+
 <header class="topo">
   <div class="wrap">
-    <a class="marca" href="#"><svg viewBox="0 0 2630.000000 2220.000000" aria-hidden="true"><g transform="translate(0.000000,2220.000000) scale(0.100000,-0.100000)"
+    <a class="marca" href="#" aria-label="Caldas &amp; Caldas"><svg viewBox="0 0 2630.000000 2220.000000" aria-hidden="true"><g transform="translate(0.000000,2220.000000) scale(0.100000,-0.100000)"
 fill="currentColor" stroke="none">
 <path d="M17655 21789 c-160 -7 -260 -17 -420 -43 -115 -19 -239 -38 -275 -41
 -123 -11 -215 -27 -355 -60 -77 -18 -194 -40 -261 -49 -67 -9 -166 -28 -220
@@ -385,102 +564,291 @@ c7 -18 21 -72 30 -120 9 -48 29 -126 46 -174 16 -49 39 -139 50 -201 11 -62
 28 184 50 275 21 91 41 190 45 220 10 92 25 161 56 257 15 50 38 145 49 210
 38 216 133 351 175 250z"/>
 </g></svg><div><b>CALDAS &amp; CALDAS</b><span>PEDIATRIA E CLÍNICA DE VACINAÇÃO</span></div></a>
-    <a class="btn btn-mini" href="https://payfast.greenn.com.br/207816/offer/092svY?cupom=INTRODUCAO1&amp;ch_id=145822" data-checkout style="text-align:center;line-height:1.4">Quero começar a introdução alimentar</a>
   </div>
 </header>
 
-<section class="hero">
+<!-- 1. ABERTURA -->
+<section class="hero escuro">
   <div class="wrap">
-    <span class="rotulo">Dr. Daniel e Dr. Sebastião Caldas · Pediatras</span>
-    <h1>Da Introdução Alimentar <span>à Mesa da Família</span></h1>
-    <p class="sub">Um guia para você conduzir a alimentação do bebê dos 6 aos 24 meses com mais segurança, sem culpa e um passo de cada vez.</p>
-    <div class="vsl">
+    <span class="pilula"><svg><use href="#i-steto"/></svg>Dr. Daniel Caldas e Dr. Sebastião Caldas · Pediatras</span>
+    <h1>Da primeira colherada à mesa da família, <span class="dest">sem precisar adivinhar</span> o próximo passo.</h1>
+    <div class="vsl-slot" id="vsl-slot">
+    <div class="vsl" id="vsl">
+      <button type="button" class="vsl-fechar" aria-label="Fechar mini-player" hidden><svg><use href="#i-x"/></svg></button>
       <vturb-smartplayer id="vid-6b056c5d3ca0bdfc5c3e26cb" style="display: block; margin: 0 auto; width: 100%; "><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 56.25% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>
     </div>
-    <a class="btn" id="cta-hero" href="https://payfast.greenn.com.br/207816/offer/092svY?cupom=INTRODUCAO1&amp;ch_id=145822" data-checkout>Quero o livro</a>
-    <p class="ficha"><b>33 capítulos</b> · 7 módulos · 6 a 24 meses</p>
-  </div>
-</section>
-
-<section class="perguntas">
-  <div class="wrap">
-    <div>
-      <span class="rotulo">No consultório</span>
-      <h2>O que os pais mais nos perguntam quando o bebê faz 6 meses</h2>
-      <figure class="foto-consultorio">
-        <div class="moldura"><img src="img/drs-caldas-consultorio.webp" alt="Dr. Sebastião Caldas, à esquerda, e Dr. Daniel Caldas, à direita, pediatras, abraçados e sorrindo no consultório de parede azul da Caldas &amp; Caldas" width="800" height="800" loading="lazy"></div>
-        <figcaption><b>Dr. Sebastião Caldas e Dr. Daniel Caldas</b> · Pediatras</figcaption>
-      </figure>
     </div>
-    <div>
-      <ul class="balao">
-        <li>“Ele faz careta e cospe tudo. Paro?”</li>
-        <li>“Pode dar ovo? E peixe?”</li>
-        <li>“Engasgou ou foi só ânsia?”</li>
-        <li>“Papinha ou BLW, qual é melhor?”</li>
-        <li>“Quanto ele tem que comer por refeição?”</li>
-        <li>“A avó deu suco. Tem problema?”</li>
-        <li>“Pode sal? E açúcar no bolo de aniversário?”</li>
-      </ul>
-      <p style="margin-top:24px">São dúvidas normais, e quase sempre chegam junto com culpa. Cada uma tem resposta no livro, explicada do jeito que explicamos na consulta, sem termos difíceis.</p>
-      <p><b>Não é um método rígido.</b> É orientação para você ter segurança na hora de oferecer e saber quando vale procurar ajuda.</p>
+    <p class="sub">Um guia para conduzir a alimentação do bebê dos 6 aos 24 meses com mais segurança e um passo de cada vez.</p>
+    <p class="sub2">Sem método rígido. Sem termos difíceis. Sem informação contraditória.</p>
+    <div class="chips"><span>33 capítulos</span><span>7 módulos</span><span>dos 6 aos 24 meses</span><span>Livro digital em PDF</span></div>
+    <div class="cta" id="cta-hero">
+        <a class="btn" href="https://payfast.greenn.com.br/207816/offer/092svY?cupom=INTRODUCAO1&amp;ch_id=145822" data-checkout>Quero começar a introdução alimentar<svg><use href="#i-seta"/></svg></a>
+        <div class="selo-drs"><div class="fotos"><img src="img/dr-daniel.webp" alt="" width="44" height="44"><img src="img/dr-sebastiao.webp" alt="" width="44" height="44"></div><div><b>Escrito por dois pediatras</b><span>Dr. Daniel Caldas e Dr. Sebastião Caldas</span></div></div>
     </div>
   </div>
 </section>
 
-<section class="sobre">
+<!-- 2. POR QUE ESSE LIVRO EXISTE -->
+<section class="branco">
   <div class="wrap">
+    <div class="estreito centro">
+      <span class="pilula"><svg><use href="#i-livro"/></svg>Por que esse livro existe</span>
+      <h2>Toda semana, <span class="dest">as mesmas perguntas</span> chegam ao consultório.</h2>
+    </div>
+
+    <div class="cap">
+      <div class="cap-foto arte-livro"><div class="hero-arte">
+        <div class="halo"></div>
+        <img class="drs" src="img/drs-recorte.webp" alt="Dr. Daniel Caldas e Dr. Sebastião Caldas, pediatras, lado a lado e sorrindo" width="760" height="842" loading="lazy">
+        <img class="livro" src="img/capa.webp" alt="Capa do livro Da Introdução Alimentar à Mesa da Família" width="640" height="906" loading="lazy">
+      </div></div>
+      <div class="linhas">
+        <span class="pilula"><svg><use href="#i-familia"/></svg>Capítulo 1</span>
+        <h3>Pai e filho, <span class="dest">dois pediatras</span>.</h3>
+        <p>Os autores são pai e filho.</p>
+        <p>Os dois são pediatras.</p>
+        <p>Os dois atendem crianças e famílias na Caldas &amp; Caldas.</p>
+        <div class="citacao">Quando o bebê chega perto dos 6 meses, a conversa muda.<br>Sai o "ele está mamando bem?".<br>Entra uma lista de dúvidas.</div>
+      </div>
+    </div>
+
+    <div class="cap inv">
+      <div class="chat" aria-label="Dúvidas que os pais levam ao consultório">
+        <small>Dúvidas que chegam ao consultório</small>
+        <p>Ele faz careta e cospe tudo. Paro?</p>
+        <p>Pode dar ovo? E peixe?</p>
+        <p>Engasgou ou foi só ânsia?</p>
+        <p>Papinha ou BLW, qual é melhor?</p>
+        <p>Quanto ele tem que comer por refeição?</p>
+        <p>A avó deu suco. Tem problema?</p>
+        <p>Pode sal? E açúcar no bolo de aniversário?</p>
+      </div>
+      <div class="linhas">
+        <span class="pilula"><svg><use href="#i-balao"/></svg>Capítulo 2</span>
+        <h3>As perguntas <span class="dest">de sempre</span>.</h3>
+        <p>São dúvidas normais.</p>
+        <p>Toda família tem.</p>
+        <p class="forte">O problema não é você ter dúvida.</p>
+        <p>O problema é a resposta estar espalhada: um vídeo diz uma coisa, o grupo da família diz outra, a vizinha diz uma terceira.</p>
+      </div>
+    </div>
+
+    <div class="cap">
+      <div class="cap-foto quadrada"><img src="img/drs-caldas-consultorio.webp" alt="Dr. Sebastião Caldas e Dr. Daniel Caldas abraçados e sorrindo no consultório da Caldas &amp; Caldas" width="760" height="760" loading="lazy"></div>
+      <div class="linhas">
+        <span class="pilula"><svg><use href="#i-livro"/></svg>Capítulo 3</span>
+        <h3>Por que <span class="dest">um livro</span>.</h3>
+        <p>Por isso eles escreveram o livro.</p>
+        <p>Para juntar num lugar só as orientações que repetem no consultório.</p>
+        <div class="mini">
+          <div><i><svg><use href="#i-steto"/></svg></i><span><b>Sociedade Brasileira de Pediatria</b><small>Base das orientações do livro</small></span></div>
+          <div><i><svg><use href="#i-livro"/></svg></i><span><b>Guia Alimentar do Ministério da Saúde</b><small>Base das orientações do livro</small></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. ESSE LIVRO É PARA VOCÊ? -->
+<section class="claro">
+  <div class="wrap">
+    <div class="estreito">
+      <div class="centro">
+        <span class="pilula"><svg><use href="#i-pergunta"/></svg>Para quem é</span>
+        <h2>Esse livro é <span class="dest">para você?</span></h2>
+        <p class="suave" style="font-size:18px">Se você se viu em pelo menos uma dessas etiquetas, é.</p>
+      </div>
+      <div class="grupo idade">
+        <h3>Pela idade</h3>
+        <div class="tags"><span>Bebê quase com 6 meses</span><span>6 a 8 meses</span><span>9 a 11 meses</span><span>12 a 15 meses</span><span>16 a 18 meses</span><span>19 a 24 meses</span></div>
+      </div>
+      <div class="grupo">
+        <h3>Pela situação</h3>
+        <div class="tags"><span>Primeiro filho</span><span>Ainda vou começar</span><span>Já comecei e travei</span><span>Em dúvida entre papinha e BLW</span><span>Bebê que recusa comida</span><span>Aceita poucos alimentos</span><span>Dificuldade com pedaços</span><span>Avó, babá ou escola ajudam a cuidar</span><span>Pouco tempo para cozinhar</span><span>Quero comer junto com a família</span><span>Gestante se preparando</span></div>
+      </div>
+      <div class="linhas" style="margin-top:30px">
+        <p>Não importa se você ainda não começou ou se já está no meio do caminho.</p>
+        <p class="forte">O livro pode ser lido na ordem ou aberto direto na idade do seu filho.</p>
+      </div>
+      <div class="info"><svg><use href="#i-info"/></svg><p><b>Quando o livro não basta sozinho:</b> se o bebê nasceu prematuro, tem alergia diagnosticada, dificuldade para engolir ou não está ganhando peso, a introdução alimentar precisa ser orientada de forma individual pelo pediatra que acompanha a criança.</p></div>
+    </div>
+    <div class="cta">
+      <a class="btn" href="https://payfast.greenn.com.br/207816/offer/092svY?cupom=INTRODUCAO1&amp;ch_id=145822" data-checkout>Quero começar a introdução alimentar<svg><use href="#i-seta"/></svg></a>
+      <div class="selo-drs"><div class="fotos"><img src="img/dr-daniel.webp" alt="" width="44" height="44" loading="lazy"><img src="img/dr-sebastiao.webp" alt="" width="44" height="44" loading="lazy"></div><div><b>Escrito por dois pediatras</b><span>Dr. Daniel Caldas e Dr. Sebastião Caldas</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. O MAPA -->
+<section class="escuro">
+  <div class="wrap">
+    <div class="estreito centro">
+      <span class="pilula"><svg><use href="#i-mapa"/></svg>O mapa: dos 6 aos 24 meses</span>
+      <h2>Cada fase tem <span class="dest">o seu capítulo</span>.</h2>
+      <p style="color:#C9D3E3;font-size:18px">Você não precisa saber tudo de uma vez.<br>Precisa saber o que vem agora.</p>
+    </div>
+    <ol class="mapa">
+      <li><span class="n">1</span><div><span class="idade">Antes de começar</span><p>Os sinais de que o bebê está pronto, postura, utensílios e o checklist da primeira refeição.</p></div></li>
+      <li><span class="n">2</span><div><span class="idade">6 a 8 meses</span><p>Descobrindo os primeiros alimentos.</p></div></li>
+      <li><span class="n">3</span><div><span class="idade">9 a 11 meses</span><p>Ampliando texturas e autonomia.</p></div></li>
+      <li><span class="n">4</span><div><span class="idade">12 a 15 meses</span><p>Aproximando-se da mesa da família.</p></div></li>
+      <li><span class="n">5</span><div><span class="idade">16 a 18 meses</span><p>Consolidando habilidades e rotinas.</p></div></li>
+      <li><span class="n">6</span><div><span class="idade">19 a 24 meses</span><p>Construindo hábitos para a vida.</p></div></li>
+      <li><span class="n">7</span><div><span class="idade">Depois dos 24 meses</span><p>O que continua na mesa da família.</p></div></li>
+    </ol>
+    <p class="fecho-mapa centro">Abriu o livro na fase do seu filho, está ali.</p>
+    <div class="cta">
+      <a class="btn" href="https://payfast.greenn.com.br/207816/offer/092svY?cupom=INTRODUCAO1&amp;ch_id=145822" data-checkout>Quero começar a introdução alimentar<svg><use href="#i-seta"/></svg></a>
+      <div class="selo-drs"><div class="fotos"><img src="img/dr-daniel.webp" alt="" width="44" height="44" loading="lazy"><img src="img/dr-sebastiao.webp" alt="" width="44" height="44" loading="lazy"></div><div><b>Escrito por dois pediatras</b><span>Dr. Daniel Caldas e Dr. Sebastião Caldas</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. SEM x COM -->
+<section class="branco">
+  <div class="wrap">
+    <div class="estreito centro">
+      <span class="pilula"><svg><use href="#i-balao"/></svg>Sem o livro x com o livro</span>
+      <h2>A diferença não está em você. <span class="dest">Está na informação</span> que chega até você.</h2>
+    </div>
+    <div class="comp estreito" style="max-width:860px">
+      <div class="comp-cab" aria-hidden="true"><span>Sem o livro</span><span>Com o livro</span></div>
+      <div class="par"><div class="sem"><i></i><span><small>Sem o livro</small>Uma dúvida, dez respostas diferentes</span></div><div class="com"><svg><use href="#i-check"/></svg><span><small>Com o livro</small>Uma orientação, escrita por dois pediatras</span></div></div>
+      <div class="par"><div class="sem"><i></i><span><small>Sem o livro</small>Vídeo solto, post salvo, print no celular</span></div><div class="com"><svg><use href="#i-check"/></svg><span><small>Com o livro</small>Tudo num lugar só, organizado por idade</span></div></div>
+      <div class="par"><div class="sem"><i></i><span><small>Sem o livro</small>Papinha ou BLW? Ninguém explica a diferença</span></div><div class="com"><svg><use href="#i-check"/></svg><span><small>Com o livro</small>Os métodos explicados lado a lado: papinha, BLW e BLISS (abordagem mista)</span></div></div>
+      <div class="par"><div class="sem"><i></i><span><small>Sem o livro</small>Careta vira dúvida: "ele não gostou?"</span></div><div class="com"><svg><use href="#i-check"/></svg><span><small>Com o livro</small>Você entende os sinais de fome e saciedade</span></div></div>
+      <div class="par"><div class="sem"><i></i><span><small>Sem o livro</small>Cada pessoa da casa faz de um jeito</span></div><div class="com"><svg><use href="#i-check"/></svg><span><small>Com o livro</small>Um capítulo para alinhar com avós, babá e escola</span></div></div>
+      <div class="par"><div class="sem"><i></i><span><small>Sem o livro</small>Cozinhar duas comidas todo dia</span></div><div class="com"><svg><use href="#i-check"/></svg><span><small>Com o livro</small>Como adaptar a comida da família sem cozinhar duas vezes</span></div></div>
+      <div class="par"><div class="sem"><i></i><span><small>Sem o livro</small>Pesquisar de novo a cada fase</span></div><div class="com"><svg><use href="#i-check"/></svg><span><small>Com o livro</small>Abre na idade do bebê e segue</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. O QUE TEM DENTRO -->
+<section class="claro">
+  <div class="wrap">
+    <div class="estreito centro">
+      <span class="pilula"><svg><use href="#i-livro"/></svg>O que tem dentro</span>
+      <h2>33 capítulos. 7 módulos. <span class="dest">Linguagem de consulta</span>, não de livro técnico.</h2>
+      <p class="suave" style="font-size:18px">Cada capítulo ocupa uma ou duas páginas. Começa com a ideia central, traz os pontos principais em cartões e termina com a orientação dos pediatras e um resumo "Para lembrar".</p>
+    </div>
+
+
+    <div class="modulos">
+      <details><summary><span class="num">1</span>Preparando o começo<svg class="mais"><use href="#i-mais"/></svg></summary><p>O que é a introdução alimentar, quando começar, como conciliar mamadas e comida, postura e utensílios, e o checklist da primeira refeição.</p></details>
+      <details><summary><span class="num">2</span>Começando com segurança<svg class="mais"><use href="#i-mais"/></svg></summary><p>Os primeiros alimentos, papinha x BLW x BLISS, texturas por idade, sinais de fome e saciedade, e a refeição como descoberta.</p></details>
+      <details><summary><span class="num">3</span>Nutrindo o crescimento<svg class="mais"><use href="#i-mais"/></svg></summary><p>Como montar um prato equilibrado, nutrientes essenciais, o que fazer com água, açúcar, sal, sucos, mel e ultraprocessados, e como introduzir alimentos alergênicos.</p></details>
+      <details><summary><span class="num">4</span>Crescendo à mesa: dos 6 aos 24 meses<svg class="mais"><use href="#i-mais"/></svg></summary><p>Um capítulo para cada fase: 6 a 8, 9 a 11, 12 a 15, 16 a 18 e 19 a 24 meses.</p></details>
+      <details><summary><span class="num">5</span>Quando surgem dificuldades<svg class="mais"><use href="#i-mais"/></svg></summary><p>Recusa, seletividade, dificuldade com pedaços e refeições difíceis (telas, pressão e conflitos à mesa).</p></details>
+      <details><summary><span class="num">6</span>Alimentação na vida real<svg class="mais"><use href="#i-mais"/></svg></summary><p>Planejamento semanal, comida da família sem cozinhar duas vezes, avós, escola e babás, passeios e viagens, e comer bem com orçamento realista.</p></details>
+      <details><summary><span class="num">7</span>Construindo hábitos para a vida<svg class="mais"><use href="#i-mais"/></svg></summary><p>O exemplo dos adultos, alimentação responsiva, comer em família, o ritmo de cada criança e o que continua depois dos 24 meses.</p></details>
+    </div>
+
+    <div class="estreito centro" style="margin-top:34px">
+      <p style="font-weight:900;color:var(--nv)">E caixas que se repetem no livro todo:</p>
+      <div class="caixas" style="justify-content:center">
+        <span class="cx-fazer"><svg><use href="#i-check"/></svg>O que fazer</span>
+        <span class="cx-evitar"><svg><use href="#i-x"/></svg>O que evitar</span>
+        <span class="cx-ped"><svg><use href="#i-steto"/></svg>Orientação do pediatra</span>
+        <span class="cx-lembrar"><svg><use href="#i-estrela"/></svg>Para lembrar</span>
+        <span class="cx-emerg"><svg><use href="#i-alerta"/></svg>Emergência (quando ligar 192)</span>
+      </div>
+    </div>
+
+    <div class="cta">
+      <a class="btn" href="https://payfast.greenn.com.br/207816/offer/092svY?cupom=INTRODUCAO1&amp;ch_id=145822" data-checkout>Quero começar a introdução alimentar<svg><use href="#i-seta"/></svg></a>
+      <div class="selo-drs"><div class="fotos"><img src="img/dr-daniel.webp" alt="" width="44" height="44" loading="lazy"><img src="img/dr-sebastiao.webp" alt="" width="44" height="44" loading="lazy"></div><div><b>Escrito por dois pediatras</b><span>Dr. Daniel Caldas e Dr. Sebastião Caldas</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. O QUE VOCÊ RECEBE E O PREÇO -->
+<section class="escuro" id="oferta">
+  <div class="wrap">
+    <div class="oferta-card">
+      <div class="oferta-topo"><img src="img/capa.webp" alt="Capa do livro Da Introdução Alimentar à Mesa da Família" width="640" height="906" loading="lazy"></div>
+      <div class="oferta-corpo">
+        <h2>O que você recebe</h2>
+        <ul class="lista">
+          <li><svg><use href="#i-check"/></svg><span>Livro digital <b>Da Introdução Alimentar à Mesa da Família</b></span></li>
+          <li><svg><use href="#i-check"/></svg><span>33 capítulos em 7 módulos, dos 6 aos 24 meses</span></li>
+          <li><svg><use href="#i-check"/></svg><span>Arquivo em PDF, para ler no celular, no tablet ou no computador</span></li>
+          <li><svg><use href="#i-check"/></svg><span>O livro chega no seu e-mail em PDF, após a confirmação do pagamento</span></li>
+        </ul>
+        <div class="preco">
+          <div class="de">de <s>R$ 297,70</s> por</div>
+          <div class="por"><small>12x de</small> R$&nbsp;6,33</div>
+          <div class="vista">ou R$ 61,60 à vista</div>
+          <div class="pagto"><span><svg><use href="#i-pix"/></svg>Pix</span><span><svg><use href="#i-cartao"/></svg>Cartão de crédito</span></div>
+        </div>
+      </div>
+      <div class="cta">
+        <a class="btn" href="https://payfast.greenn.com.br/207816/offer/092svY?cupom=INTRODUCAO1&amp;ch_id=145822" data-checkout>Quero começar a introdução alimentar<svg><use href="#i-seta"/></svg></a>
+        <div class="selo-drs"><div class="fotos"><img src="img/dr-daniel.webp" alt="" width="44" height="44" loading="lazy"><img src="img/dr-sebastiao.webp" alt="" width="44" height="44" loading="lazy"></div><div><b>Escrito por dois pediatras</b><span>Dr. Daniel Caldas e Dr. Sebastião Caldas</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. QUEM ESCREVEU -->
+<section class="branco">
+  <div class="wrap">
+    <div class="centro">
+      <span class="pilula"><svg><use href="#i-steto"/></svg>Os autores</span>
+      <h2>Quem <span class="dest">escreveu</span></h2>
+    </div>
     <div class="autores">
-      <figure class="foto-dr"><img src="img/drs-caldas-juntos.jpg" alt="Dr. Daniel Caldas e Dr. Sebastião Caldas, médicos pediatras, lado a lado e sorrindo no consultório da Caldas &amp; Caldas" width="1000" height="1250" loading="lazy"></figure>
-      <div class="duo">
-        <figure class="medico"><img src="img/dr-daniel.jpg" alt="Retrato do Dr. Daniel Caldas, médico pediatra, de jaleco preto" width="640" height="800" loading="lazy"><figcaption><b>Dr. Daniel Caldas</b><span>Pediatra</span><small>CRM-GO 12.195 · RQE 8.175</small></figcaption></figure>
-        <figure class="medico"><img src="img/dr-sebastiao.jpg" alt="Retrato do Dr. Sebastião Caldas, médico pediatra, de paletó e estetoscópio no consultório" width="640" height="800" loading="lazy"><figcaption><b>Dr. Sebastião Caldas</b><span>Pediatra</span><small>CRM-GO 2.514 · RQE 231</small></figcaption></figure>
-      </div>
+      <figure class="autor"><img src="img/dr-daniel.webp" alt="Retrato do Dr. Daniel Caldas, médico pediatra" width="480" height="600" loading="lazy"><div><b>Dr. Daniel Caldas</b><span>Médico Pediatra</span><small>CRM-GO 12.195 · RQE 8.175</small></div></figure>
+      <figure class="autor"><img src="img/dr-sebastiao.webp" alt="Retrato do Dr. Sebastião Caldas, médico pediatra" width="480" height="600" loading="lazy"><div><b>Dr. Sebastião Caldas</b><span>Médico Pediatra</span><small>CRM-GO 2.514 · RQE 231</small></div></figure>
     </div>
-    <div>
-      <span class="rotulo">Quem escreveu</span>
-      <h2>Dr. Daniel e Dr. Sebastião Caldas</h2>
-      <div class="espec">Médicos Pediatras</div>
-      <div class="credenciais">
-        <span><b>Caldas &amp; Caldas</b> Pediatria e Clínica de Vacinação</span>
-      </div>
-      <p>Pai e filho, os dois atendem crianças e famílias na Caldas &amp; Caldas. O livro reúne as orientações que eles repetem toda semana no consultório, com base nas recomendações da Sociedade Brasileira de Pediatria e do Guia Alimentar do Ministério da Saúde.</p>
+    <p class="bio">Pai e filho, os dois atendem crianças e famílias na <b>Caldas &amp; Caldas Pediatria e Clínica de Vacinação</b>. O livro reúne as orientações que eles repetem toda semana no consultório, com base nas recomendações da Sociedade Brasileira de Pediatria e do Guia Alimentar do Ministério da Saúde.</p>
+    <div class="cta">
+      <a class="btn" href="https://payfast.greenn.com.br/207816/offer/092svY?cupom=INTRODUCAO1&amp;ch_id=145822" data-checkout>Quero começar a introdução alimentar<svg><use href="#i-seta"/></svg></a>
+      <div class="selo-drs"><div class="fotos"><img src="img/dr-daniel.webp" alt="" width="44" height="44" loading="lazy"><img src="img/dr-sebastiao.webp" alt="" width="44" height="44" loading="lazy"></div><div><b>Escrito por dois pediatras</b><span>Dr. Daniel Caldas e Dr. Sebastião Caldas</span></div></div>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0">
+<!-- 9. FAQ -->
+<section class="claro faq">
   <div class="wrap">
-    <div class="aviso">
-      <h3>Antes de comprar</h3>
-      <p>O livro é educativo e não substitui a consulta. Se o bebê nasceu prematuro, tem alergia diagnosticada, dificuldade para engolir ou não está ganhando peso, a introdução alimentar precisa ser orientada individualmente pelo pediatra dele.</p>
+    <div class="estreito">
+      <div class="centro">
+        <span class="pilula"><svg><use href="#i-pergunta"/></svg>Perguntas frequentes</span>
+        <h2>Ficou <span class="dest">alguma dúvida?</span></h2>
+      </div>
+      <div style="margin-top:28px">
+        <details><summary>Para qual idade serve o livro?<svg><use href="#i-mais"/></svg></summary><p>Dos 6 aos 24 meses, com um capítulo sobre o que continua depois dos 2 anos. Serve também para quem está se preparando antes de começar.</p></details>
+        <details><summary>Já comecei a introdução alimentar. Ainda vale?<svg><use href="#i-mais"/></svg></summary><p>Vale. Você pode ir direto ao capítulo da idade do seu filho ou ao módulo de dificuldades (recusa, seletividade, pedaços).</p></details>
+        <details><summary>O livro segue papinha ou BLW?<svg><use href="#i-mais"/></svg></summary><p>Os dois, e também o BLISS (abordagem mista). O livro explica cada um para você entender as diferenças. Não é um método rígido.</p></details>
+        <details><summary>Como eu recebo?<svg><use href="#i-mais"/></svg></summary><p>O livro é digital, em PDF, e chega no seu e-mail depois da confirmação do pagamento.</p></details>
+        <details><summary>Consigo ler no celular?<svg><use href="#i-mais"/></svg></summary><p>Sim. O PDF abre no celular, no tablet e no computador.</p></details>
+        <details><summary>É livro físico?<svg><use href="#i-mais"/></svg></summary><p>Não. É um livro digital em PDF.</p></details>
+        <details><summary>Quais são as formas de pagamento?<svg><use href="#i-mais"/></svg></summary><p>Pix ou cartão de crédito, à vista ou em até 12x.</p></details>
+        <details><summary>Meu bebê nasceu prematuro ou tem alergia. O livro serve?<svg><use href="#i-mais"/></svg></summary><p>O livro traz a orientação geral. Em casos de prematuridade, alergia diagnosticada, dificuldade para engolir ou pouco ganho de peso, a introdução alimentar precisa ser orientada individualmente pelo pediatra que acompanha a criança.</p></details>
+        <details><summary>Quem escreveu?<svg><use href="#i-mais"/></svg></summary><p>Dr. Daniel Caldas e Dr. Sebastião Caldas, pediatras, pai e filho, da Caldas &amp; Caldas.</p></details>
+        <details><summary>Fiquei com outra dúvida. Com quem falo?<svg><use href="#i-mais"/></svg></summary><p>Chame no <a href="https://wa.me/556492935031" target="_blank" rel="noopener">WhatsApp (64) 9293-5031</a>.</p></details>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="oferta" id="oferta">
-  <div class="wrap">
-    <div class="caixa">
-      <span class="rotulo">Acesso imediato por e-mail</span>
-      <h2>Da Introdução Alimentar à Mesa da Família</h2>
-      <ul>
-        <li>Livro completo, com 33 capítulos em 7 módulos</li>
-        <li>Para bebês dos 6 aos 24 meses</li>
-      </ul>
-      <div class="preco">
-        <div class="de">de R$ 297,70</div>
-        <div class="por"><small>12x de</small> R$ 6,33</div>
-        <div class="parc">ou R$ 61,60 à vista</div>
-      </div>
-      <a class="btn" href="https://payfast.greenn.com.br/207816/offer/092svY?cupom=INTRODUCAO1&amp;ch_id=145822" data-checkout style="text-align:center;line-height:1.4">Quero começar a introdução alimentar</a>
-      <p class="pagto">Pix ou cartão. O livro chega no seu <span class="nw">e-mail</span> em PDF.</p>
+<!-- 10. FECHAMENTO -->
+<section class="escuro final">
+  <div class="wrap centro">
+    <p>Você não precisa saber tudo hoje.</p>
+    <p>Só o próximo passo.</p>
+    <p class="ult">E ele está no livro.</p>
+    <div class="cta" id="cta-final">
+      <a class="btn" href="https://payfast.greenn.com.br/207816/offer/092svY?cupom=INTRODUCAO1&amp;ch_id=145822" data-checkout>Quero começar a introdução alimentar<svg><use href="#i-seta"/></svg></a>
+      <div class="selo-drs"><div class="fotos"><img src="img/dr-daniel.webp" alt="" width="44" height="44" loading="lazy"><img src="img/dr-sebastiao.webp" alt="" width="44" height="44" loading="lazy"></div><div><b>Escrito por dois pediatras</b><span>Dr. Daniel Caldas e Dr. Sebastião Caldas</span></div></div>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <a class="marca" href="#"><svg viewBox="0 0 2630.000000 2220.000000" aria-hidden="true"><g transform="translate(0.000000,2220.000000) scale(0.100000,-0.100000)"
+    <a class="marca" href="#" aria-label="Caldas &amp; Caldas"><svg viewBox="0 0 2630.000000 2220.000000" aria-hidden="true"><g transform="translate(0.000000,2220.000000) scale(0.100000,-0.100000)"
 fill="currentColor" stroke="none">
 <path d="M17655 21789 c-160 -7 -260 -17 -420 -43 -115 -19 -239 -38 -275 -41
 -123 -11 -215 -27 -355 -60 -77 -18 -194 -40 -261 -49 -67 -9 -166 -28 -220
@@ -674,22 +1042,36 @@ c7 -18 21 -72 30 -120 9 -48 29 -126 46 -174 16 -49 39 -139 50 -201 11 -62
 28 184 50 275 21 91 41 190 45 220 10 92 25 161 56 257 15 50 38 145 49 210
 38 216 133 351 175 250z"/>
 </g></svg><div><b>CALDAS &amp; CALDAS</b><span>PEDIATRIA E CLÍNICA DE VACINAÇÃO</span></div></a>
-    <p>Dr. Daniel Caldas · Médico Pediatra · CRM-GO&nbsp;12.195 · RQE&nbsp;8.175<br>Dr. Sebastião Caldas · Médico Pediatra · CRM-GO&nbsp;2.514 · RQE&nbsp;231<br>Material educativo. Não substitui a consulta pediátrica. © 2026 Caldas &amp; Caldas · CNPJ&nbsp;11.856.717/0001-56<br><a href="https://wa.me/556492935031" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Contato: WhatsApp (64)&nbsp;9293-5031</a> · <a href="/privacidade/" style="color:inherit;text-decoration:underline">Política de privacidade</a></p>
+    <p><span class="nw">Dr. Daniel Caldas · Médico Pediatra</span> · <span class="nw">CRM-GO 12.195 · RQE 8.175</span><br><span class="nw">Dr. Sebastião Caldas · Médico Pediatra</span> · <span class="nw">CRM-GO 2.514 · RQE 231</span></p>
+    <p><span class="nw">CNPJ 11.856.717/0001-56</span> · <a href="https://wa.me/556492935031" target="_blank" rel="noopener" class="nw">WhatsApp (64) 9293-5031</a> · <a href="/privacidade/" class="nw">Política de privacidade</a></p>
+    <p>© 2026 Caldas &amp; Caldas</p>
   </div>
 </footer>
 
-<div class="fixo"><a class="btn" href="https://payfast.greenn.com.br/207816/offer/092svY?cupom=INTRODUCAO1&amp;ch_id=145822" data-checkout>Comprar · 12x de R$ 6,33</a></div>
+<div class="fixo oculto" aria-hidden="true"><a class="btn" href="https://payfast.greenn.com.br/207816/offer/092svY?cupom=INTRODUCAO1&amp;ch_id=145822" data-checkout tabindex="-1">Quero começar · 12x de R$ 6,33</a></div>
+<a class="wpp" href="https://wa.me/556492935031" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24s8.24 3.7 8.24 8.24-3.69 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43s.17-.25.25-.41c.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18s-.22-.16-.47-.28z"/></svg></a>
+
 <script>
+/* barra fixa do celular: aparece depois do topo e some na oferta e no fechamento */
 (function(){
   var barra=document.querySelector('.fixo');
-  var alvos=[document.getElementById('cta-hero'),document.getElementById('oferta')];
-  if(!barra||!('IntersectionObserver' in window))return;
-  var vis=new Set();
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});
-    barra.classList.toggle('oculto',vis.size>0);
-  });
-  alvos.forEach(function(el){if(el)io.observe(el)});
+  var hero=document.getElementById('cta-hero');
+  var esconder=[document.getElementById('oferta'),document.getElementById('cta-final')];
+  if(!barra||!hero||!('IntersectionObserver' in window))return;
+  var passouHero=false, vis=new Set();
+  function atualiza(){var mostrar=passouHero&&vis.size===0;barra.classList.toggle('oculto',!mostrar);barra.setAttribute('aria-hidden',mostrar?'false':'true');barra.querySelector('a').tabIndex=mostrar?0:-1;}
+  new IntersectionObserver(function(es){es.forEach(function(e){passouHero=!e.isIntersecting&&e.boundingClientRect.top<0;});atualiza();}).observe(hero);
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});atualiza();});
+  esconder.forEach(function(el){if(el)io.observe(el)});
+})();
+/* módulos: abertos em grade no computador, acordeão no celular */
+(function(){
+  var mq=window.matchMedia('(min-width:901px)');
+  var ds=document.querySelectorAll('.modulos details');
+  function aplica(){ds.forEach(function(d){d.open=mq.matches;});}
+  aplica();
+  if(mq.addEventListener)mq.addEventListener('change',aplica);
+  ds.forEach(function(d){d.querySelector('summary').addEventListener('click',function(ev){if(mq.matches)ev.preventDefault();});});
 })();
 </script>
 
@@ -705,6 +1087,21 @@ c7 -18 21 -72 30 -120 9 -48 29 -126 46 -174 16 -49 39 -139 50 -201 11 -62
       a.href=url.toString();
     }catch(e){}
   });
+})();
+</script>
+<script>
+/* VSL: vira mini-player no canto quando sai da tela (mesmo elemento, só muda o posicionamento; o vídeo não reinicia) */
+(function(){
+  var slot=document.getElementById('vsl-slot'), vsl=document.getElementById('vsl');
+  if(!slot||!vsl||!('IntersectionObserver' in window))return;
+  var btn=vsl.querySelector('.vsl-fechar'), fechado=false;
+  function solta(){slot.style.minHeight='';vsl.classList.remove('flutua');btn.hidden=true;}
+  function prende(){if(fechado||vsl.classList.contains('flutua'))return;slot.style.minHeight=slot.offsetHeight+'px';vsl.classList.add('flutua');btn.hidden=false;}
+  new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){solta();fechado=false;}
+    else if(e.boundingClientRect.top<0){prende();}
+  });},{threshold:0}).observe(slot);
+  btn.addEventListener('click',function(){fechado=true;solta();});
 })();
 </script>
 
